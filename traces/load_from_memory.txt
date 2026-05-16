@@ -1,0 +1,2 @@
+LOAD R1 20
+LOAD R2 30
